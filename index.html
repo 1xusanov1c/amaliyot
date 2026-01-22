@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <title>Document</title>
+
+</head>
+
+<body class="min-h-screen flex items-center justify-center
+    bg-gradient-to-br from-blue-900 via-blue-700 to-blue-500
+    px-4">
+    <div
+        class="w-full max-w-[380px] p-6 sm:p-8 rounded-2xl bg-white/10 backdrop-blur-xl border border-white/20 shadow-2xl animate-card">
+        <h2 class="text-white text-xl sm:text-2xl font-semibold text-center mb-6">Your logo</h2>
+        <h3 class="text-white text-base sm:text-lg font-medium mb-4"> Login</h3>
+
+        <label class="text-white text-sm">Email</label>
+        <input type="email" placeholder="username@gmail.com"
+            class="w-full mt-1 mb-4 px-4 py-2 sm:py-2.5 rounded-lg bg-white text-gray-800 outline-none">
+
+        <label class="text-white text-sm"> Password</label>
+        <div class="relative">
+            <input id="password" type="password" placeholder="Password"
+                class="w-full mt-1 mb-4 px-4 py-2 rounded-lg bg-white text-gray-800 outline-none">
+
+            <button type="button" onclick="togglePassword()" class="absolute right-3 top-6 -translate-y-1/2">
+                <i id="eye-open" class="fa-regular fa-eye"></i>
+                <i id="eye-close" class="fa-regular fa-eye-slash hidden"></i>
+            </button>
+            
+        </div>
+        <div class="text-right mb-4">
+            <a href="#" class="text-sm text-white/80 hover:text-white">Forgot Password?</a>
+        </div>
+
+
+        <button
+            class="w-full py-2 rounded-lg bg-blue-900 active:bg-blue-400 active:text-black hover:bg-white  hover:text-black text-white font-semibold transition">
+            Sign in
+        </button>
+
+        <p class="text-center text-white/70 text-sm py-4">or continue with</p>
+        <div class="flex gap-3 justify-center">
+            <button
+                class="w-10 h-10 rounded-lg bg-white hover:border flex items-center justify-center transition-all duration-300 hover:bg-blue-400 hover:scale-110"><img
+                    width="96" height="96" src="https://img.icons8.com/color/96/google-logo.png"
+                    alt="google-logo" /></button>
+            <button
+                class="w-10 h-10 rounded-lg bg-white hover:border flex items-center justify-center transition-all duration-300 hover:bg-blue-400 hover:scale-110"><img
+                    width="90" height="90" src="https://img.icons8.com/ios-glyphs/90/github.png"
+                    alt="github" /></img></button>
+            <button
+                class="w-10 h-10 rounded-lg bg-white hover:border flex items-center justify-center transition-all duration-300 hover:bg-blue-400 hover:scale-110"><img
+                    width="96" height="96" src="https://img.icons8.com/fluency/96/facebook-new.png"
+                    alt="facebook-new" /></i></button>
+        </div>
+        <p class="text-center text-white/70 text-sm mt-4 ">Don’t have an account yet?<a href="#"
+                class="text-white font-semibold hover:underline px-1">Register for free</a></p>
+    </div>
+
+
+    <script src="./main.js"></script>
+</body>
+
